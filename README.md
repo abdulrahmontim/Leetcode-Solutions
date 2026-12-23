@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0771-jewels-and-stones](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0771-jewels-and-stones](https://github.com/abdulrahmontim/Leetcode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
